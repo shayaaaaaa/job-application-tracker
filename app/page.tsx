@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Briefcase, CheckCircle2, TrendingUp } from "lucide-react";
 import Link from "next/link";
+import ImageTabs from "@/components/image-tabs";
 
 export default function Home() {
   return (
@@ -30,7 +31,7 @@ export default function Home() {
         </section>
 
         {/* Hero Images Section with Tabs */}
-        <ImageTabs />
+        <ImageTabs /> 
       </main>
 
     </div>
