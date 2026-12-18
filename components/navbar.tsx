@@ -29,21 +29,7 @@ export default function Navbar() {
                 </div>
             </div>
 
-            <div>
-                <Link href="/sign-in">
-                <Button
-                  variant="ghost"
-                  className="text-gray-700 hover:text-black"
-                >
-                  Log In
-                </Button>
-              </Link>
-              <Link href="/sign-up">
-                <Button className="bg-primary hover:bg-primary/90">
-                  Start for free
-                </Button>
-              </Link>
-            </div>
+          
         </nav>
     );
 }
