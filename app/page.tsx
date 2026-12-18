@@ -28,6 +28,9 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* Hero Images Section with Tabs */}
+        <ImageTabs />
       </main>
 
     </div>
